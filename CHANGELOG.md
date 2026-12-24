@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.1.6](https://github.com/AtaCanYmc/GitRadar/compare/v0.1.5...v0.1.6) (2026-12-24)
+
+
+### Bug Fixes
+
+* **cli:** report GitHub search failures and number recommendations once ([21a1aab](https://github.com/AtaCanYmc/GitRadar/commit/21a1aabecf04b8452edfe58f7fd51fb758f4854e))
+* **cli:** report GitHub search failures and number recommendations once ([b4e0428](https://github.com/AtaCanYmc/GitRadar/commit/b4e04284008b5a27807cb39dd6797b1fe793c410))
+
+
+### Documentation
+
+* apply well-document governance, anti-slop rewrite, and CI gates ([f64cd3d](https://github.com/AtaCanYmc/GitRadar/commit/f64cd3d552aa27a4021dc7d27bf6169687fbe613))
+* describe rate-limit errors after the search fix ([7c519d9](https://github.com/AtaCanYmc/GitRadar/commit/7c519d9919a00786811eefa990f9d77912178487))
+* **readme:** replace wide banner with square app icon logo ([b33e7fa](https://github.com/AtaCanYmc/GitRadar/commit/b33e7fa4f48a49d180a32822796113c7a8bd8445))
+* rewrite README and add guides and project website ([f1e8819](https://github.com/AtaCanYmc/GitRadar/commit/f1e881993cf6e26286adfad88fa3ebbc8fa48dff))
+* rewrite README and add guides and project website ([0b995cf](https://github.com/AtaCanYmc/GitRadar/commit/0b995cfa8e81dc3b0d0d1964dc69368a862b57a1))
+
 ## [0.1.5](https://github.com/AtaCanYmc/GitRadar/compare/v0.1.4...v0.1.5) (2026-09-06)
 
 
