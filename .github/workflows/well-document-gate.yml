@@ -1,10 +1,6 @@
 name: Well Document Governance Gate
 
 on:
-  push:
-    branches: [ main, develop ]
-  pull_request:
-    branches: [ main, develop ]
   workflow_call:
     inputs:
       check_governance:

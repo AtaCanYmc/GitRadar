@@ -5,6 +5,10 @@ on:
     branches: [ main, develop ]
   pull_request:
     branches: [ main, develop ]
+    types: [ opened, synchronize, reopened, ready_for_review ]
+
+permissions:
+  contents: read
 
 jobs:
   test:
@@ -52,3 +56,57 @@ jobs:
               sys.exit(1)
           print("Internal documentation links verified.")
           '
+
+  governance:
+    name: Governance
+    uses: ./.github/workflows/well-document-gate.yml
+
+  auto-merge:
+    name: Auto-Merge
+    needs: [ test, governance ]
+    # Only PRs from branches in this repository, written by the owner or Dependabot.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.base_ref == 'main' &&
+      !github.event.pull_request.draft &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      (github.event.pull_request.user.login == github.repository_owner ||
+      github.event.pull_request.user.login == 'dependabot[bot]')
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: write
+      pages: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_REPO: ${{ github.repository }}
+
+    steps:
+      - name: Read Dependabot Metadata
+        id: metadata
+        if: github.event.pull_request.user.login == 'dependabot[bot]'
+        uses: dependabot/fetch-metadata@v3
+
+      # Major updates and GitHub Actions updates are left for manual review.
+      - name: Squash and Merge
+        id: merge
+        if: >-
+          github.event.pull_request.user.login == github.repository_owner ||
+          (steps.metadata.outputs.package-ecosystem == 'pip' &&
+          contains(fromJSON('["version-update:semver-minor", "version-update:semver-patch"]'), steps.metadata.outputs.update-type))
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          gh pr merge "$PR_URL" --squash --match-head-commit "$HEAD_SHA"
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+
+      # Merges made with GITHUB_TOKEN do not trigger push workflows or Pages builds.
+      - name: Start Release Please and Pages Build
+        if: steps.merge.outputs.merged == 'true'
+        run: |
+          gh workflow run release-please.yml --ref main
+          if gh api "repos/$GH_REPO/pages" --silent; then
+            gh api --method POST "repos/$GH_REPO/pages/builds" --silent
+          fi
