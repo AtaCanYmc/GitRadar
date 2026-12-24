@@ -1,5 +1,6 @@
+import re
 from typing import Optional, List
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 class RepositoryInfo(BaseModel):
@@ -64,4 +65,10 @@ class GapAnalysisReport(BaseModel):
     actionable_recommendations: List[str] = Field(default_factory=list, description="Actionable recommendations for the developer")
     opportunity_score: int = Field(default=80, description="Opportunity potential score from 1-100")
     implementation_guide: Optional[ImplementationGuide] = Field(default=None, description="Architecture, tech stack, and open source building blocks")
+
+    @field_validator("actionable_recommendations")
+    @classmethod
+    def strip_list_numbers(cls, items: List[str]) -> List[str]:
+        """Drop numbering added by the model, since every interface numbers the items itself."""
+        return [re.sub(r"^\s*\d+[.)]\s+", "", item) for item in items]
 

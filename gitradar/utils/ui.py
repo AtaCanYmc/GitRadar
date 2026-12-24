@@ -161,7 +161,7 @@ def display_gap_report(report: GapAnalysisReport) -> None:
     # 4. Actionable Recommendations
     rec_md = "### 💡 Strategic Developer Recommendations\n"
     for idx, rec in enumerate(report.actionable_recommendations, 1):
-        rec_md += f"**{idx}.** {rec}\n"
+        rec_md += f"{idx}. {rec}\n"
 
     console.print(Panel(Markdown(rec_md), title="[bold cyan]🛠️ Action Plan & Recommendations[/bold cyan]", border_style="cyan"))
     console.print()
