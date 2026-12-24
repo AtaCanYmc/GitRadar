@@ -101,3 +101,17 @@ GitRadar uses Release Please for automated semantic versioning and PyPI publishi
 3. Run `pytest` and verify all test modules pass.
 4. Run `make sync-demo` if core package or web assets changed.
 5. Open a pull request against `main` with verification output attached.
+
+### Automatic Merging
+
+The `auto-merge` job in `.github/workflows/ci.yml` squash-merges a pull request into `main` after the tests and documentation checks pass.
+
+| Pull request | Merged automatically |
+| :--- | :--- |
+| From the repository owner, on a branch in this repository | Yes, unless it is a draft |
+| Dependabot minor and patch updates for Python packages | Yes |
+| Dependabot major updates and GitHub Actions updates | No |
+| Release Please release | No, because merging it publishes to PyPI |
+| From any other contributor | No |
+
+GitHub may refuse to let the job merge changes to files in `.github/workflows/`. Merge those pull requests manually. Keep a pull request in draft to stop it from merging.
