@@ -30,6 +30,13 @@ dev = [
     "pytest-asyncio>=0.21.0",
 ]
 
+[project.urls]
+Homepage = "https://atacanymc.com.tr/GitRadar/"
+Documentation = "https://atacanymc.com.tr/GitRadar/getting-started.html"
+Source = "https://github.com/AtaCanYmc/GitRadar"
+Changelog = "https://github.com/AtaCanYmc/GitRadar/blob/main/CHANGELOG.md"
+Issues = "https://github.com/AtaCanYmc/GitRadar/issues"
+
 [project.scripts]
 gitradar = "gitradar.cli:app"
 

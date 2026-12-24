@@ -1,0 +1,30 @@
+title: GitRadar
+description: Check a project idea against the repositories already on GitHub, and see what they leave open.
+url: https://atacanymc.com.tr
+baseurl: /GitRadar
+repo_url: https://github.com/AtaCanYmc/GitRadar
+demo_url: https://git-radar-theta.vercel.app
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: doc
+      image: /assets/logo.png
+
+nav:
+  - title: Getting started
+    path: /getting-started.html
+  - title: CLI reference
+    path: /cli.html
+  - title: Configuration
+    path: /configuration.html
+  - title: Python and HTTP API
+    path: /api.html
+  - title: Troubleshooting
+    path: /troubleshooting.html

@@ -1,0 +1,103 @@
+---
+layout: default
+title: See who already built your idea
+---
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>See who already built your idea, and what they left out.</h1>
+      <p class="lede">Describe a project in one sentence. GitRadar searches GitHub, ranks the closest repositories, and reports how crowded the space is and which needs are still open.</p>
+      <div class="install">
+        <code id="install-command">pip install gitradar</code>
+        <button type="button" data-copy="install-command" hidden>Copy</button>
+      </div>
+      <p class="actions">
+        <a class="button" href="{{ '/getting-started.html' | relative_url }}">Get started</a>
+        <a href="{{ site.demo_url }}">Try it in the browser</a>
+      </p>
+      <p class="note">Needs Python 3.10 or newer and a model: any OpenAI-compatible API, or a local one through Ollama.</p>
+    </div>
+
+    <div class="scope" id="scope">
+      <p class="scope-idea">Idea: <q>AI code review tool for git hooks</q></p>
+      <svg id="scope-plot" viewBox="-110 -110 220 220" aria-hidden="true" hidden></svg>
+      <div class="scope-control" id="scope-control" hidden>
+        <label for="threshold">Minimum relevance <output id="threshold-value" for="threshold">50</output></label>
+        <input type="range" id="threshold" min="0" max="100" step="5" value="50">
+        <p id="scope-status" role="status"></p>
+      </div>
+      <table>
+        <caption>Closer to the center means more relevant. Larger dots have more stars. These are made-up repositories, ranked with GitRadar's real scoring formula.</caption>
+        <thead><tr><th scope="col">Repository</th><th scope="col">Relevance</th><th scope="col">Stars</th><th scope="col">Score</th></tr></thead>
+        <tbody id="scope-rows">
+          <tr data-angle="35"><th scope="row">sample/hook-reviewer</th><td>92</td><td>840</td><td>82.8</td></tr>
+          <tr data-angle="150"><th scope="row">sample/diff-critic</th><td>85</td><td>3200</td><td>81.6</td></tr>
+          <tr data-angle="265"><th scope="row">sample/pr-review-bot</th><td>71</td><td>12400</td><td>75.5</td></tr>
+          <tr data-angle="200"><th scope="row">sample/lint-everything</th><td>44</td><td>26500</td><td>58.7</td></tr>
+          <tr data-angle="75"><th scope="row">sample/commit-guard</th><td>58</td><td>410</td><td>57.1</td></tr>
+          <tr data-angle="320"><th scope="row">sample/git-toolkit</th><td>27</td><td>58000</td><td>48.9</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>What you get back</h2>
+      <p class="intro">Every report scores saturation and opportunity out of 100, then separates what competitors do well from what they miss. This excerpt comes from the <a href="{{ site.repo_url }}/blob/main/examples/sample_gap_report.json">sample report</a> in the repository.</p>
+      <div class="report">
+        <div>
+          <h3>Already covered</h3>
+          <ul>
+            <li>Popular GitHub Action integration</li>
+            <li>OpenAI API support</li>
+            <li>Easy git-hook installation</li>
+          </ul>
+        </div>
+        <div class="open">
+          <h3>Still open</h3>
+          <ul>
+            <li>Instant feedback on large git diffs</li>
+            <li>Local model fallback when offline</li>
+            <li>Interactive diff highlighting in the terminal</li>
+          </ul>
+        </div>
+      </div>
+      <p>You also get differentiators, next steps, and, when the model supplies one, a suggested stack with open-source building blocks. The scores are a model's judgment of the repositories it was shown. Treat them as a starting point for your own research.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>How a scan works</h2>
+    <ol class="steps">
+      <li><h3>Expand the idea</h3><p>The model turns your sentence into search keywords and GitHub topics.</p></li>
+      <li><h3>Search GitHub</h3><p>The searches run in parallel. Duplicates are removed, and the five most-starred results get a README excerpt.</p></li>
+      <li><h3>Rank by fit</h3><p>Relevance counts for 70% of the score and stars for 30%, so a popular but loosely related project is less likely to crowd out a direct competitor.</p></li>
+      <li><h3>Write the report</h3><p>The model compares the repositories that remain and lists the gaps between them.</p></li>
+    </ol>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Use it where you work</h2>
+      <div class="ways">
+        <div><h3>Terminal</h3><p>Run a full analysis, or a plain GitHub search with no model involved.</p></div>
+        <pre><code>gitradar analyze "Log viewer for Kubernetes pods" --limit 10
+gitradar search "terminal devtools" --sort stars</code></pre>
+        <div><h3>Browser</h3><p>A local dashboard in English or Turkish that downloads reports as Markdown or JSON.</p></div>
+        <pre><code>gitradar ui</code></pre>
+        <div><h3>Python</h3><p>Call the same services from your own code. See the <a href="{{ '/api.html' | relative_url }}">API guide</a>.</p></div>
+        <pre><code>from gitradar.services.github import GitHubService
+from gitradar.services.llm import LLMService</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Where your keys and ideas go</h2>
+    <p>On your machine, GitRadar talks only to GitHub and the model provider you choose. Saved keys stay in <code>~/.config/gitradar/config.env</code>. Your idea and the repository details are sent to that provider, so use a local model if the idea has to stay private from it. GitHub still receives the search terms.</p>
+    <p>The hosted demo is different: your keys are stored in your browser and pass through the demo server with each request. The server does not save them.</p>
+    <p><a class="button" href="{{ '/getting-started.html' | relative_url }}">Get started</a></p>
+  </section>
+</main>
+<script src="{{ '/assets/scope.js' | relative_url }}" defer></script>

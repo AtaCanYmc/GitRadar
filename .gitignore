@@ -53,3 +53,7 @@ coverage.xml
 
 # MacOS
 .DS_Store
+
+# Jekyll site build
+docs/_site/
+docs/.jekyll-cache/

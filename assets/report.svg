@@ -1,0 +1,221 @@
+<svg class="rich-terminal" viewBox="0 0 1360 1001.5999999999999" xmlns="http://www.w3.org/2000/svg">
+    <!-- Generated with Rich https://www.textualize.io -->
+    <style>
+
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Regular"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Regular.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Regular.woff") format("woff");
+        font-style: normal;
+        font-weight: 400;
+    }
+    @font-face {
+        font-family: "Fira Code";
+        src: local("FiraCode-Bold"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff2/FiraCode-Bold.woff2") format("woff2"),
+                url("https://cdnjs.cloudflare.com/ajax/libs/firacode/6.2.0/woff/FiraCode-Bold.woff") format("woff");
+        font-style: bold;
+        font-weight: 700;
+    }
+
+    .terminal-2348349807-matrix {
+        font-family: Fira Code, monospace;
+        font-size: 20px;
+        line-height: 24.4px;
+        font-variant-east-asian: full-width;
+    }
+
+    .terminal-2348349807-title {
+        font-size: 18px;
+        font-weight: bold;
+        font-family: arial;
+    }
+
+    .terminal-2348349807-r1 { fill: #68a0b3;font-weight: bold }
+.terminal-2348349807-r2 { fill: #c5c8c6 }
+.terminal-2348349807-r3 { fill: #c5c8c6;font-weight: bold }
+.terminal-2348349807-r4 { fill: #d0b344 }
+.terminal-2348349807-r5 { fill: #d0b344;font-weight: bold }
+.terminal-2348349807-r6 { fill: #98a84b;font-weight: bold }
+.terminal-2348349807-r7 { fill: #c5c8c6;font-style: italic; }
+.terminal-2348349807-r8 { fill: #608ab1;font-weight: bold }
+.terminal-2348349807-r9 { fill: #98a84b }
+.terminal-2348349807-r10 { fill: #cc555a }
+.terminal-2348349807-r11 { fill: #cc555a;font-weight: bold }
+.terminal-2348349807-r12 { fill: #98729f;font-weight: bold }
+    </style>
+
+    <defs>
+    <clipPath id="terminal-2348349807-clip-terminal">
+      <rect x="0" y="0" width="1341.0" height="950.5999999999999" />
+    </clipPath>
+    <clipPath id="terminal-2348349807-line-0">
+    <rect x="0" y="1.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-1">
+    <rect x="0" y="25.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-2">
+    <rect x="0" y="50.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-3">
+    <rect x="0" y="74.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-4">
+    <rect x="0" y="99.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-5">
+    <rect x="0" y="123.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-6">
+    <rect x="0" y="147.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-7">
+    <rect x="0" y="172.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-8">
+    <rect x="0" y="196.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-9">
+    <rect x="0" y="221.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-10">
+    <rect x="0" y="245.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-11">
+    <rect x="0" y="269.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-12">
+    <rect x="0" y="294.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-13">
+    <rect x="0" y="318.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-14">
+    <rect x="0" y="343.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-15">
+    <rect x="0" y="367.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-16">
+    <rect x="0" y="391.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-17">
+    <rect x="0" y="416.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-18">
+    <rect x="0" y="440.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-19">
+    <rect x="0" y="465.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-20">
+    <rect x="0" y="489.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-21">
+    <rect x="0" y="513.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-22">
+    <rect x="0" y="538.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-23">
+    <rect x="0" y="562.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-24">
+    <rect x="0" y="587.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-25">
+    <rect x="0" y="611.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-26">
+    <rect x="0" y="635.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-27">
+    <rect x="0" y="660.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-28">
+    <rect x="0" y="684.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-29">
+    <rect x="0" y="709.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-30">
+    <rect x="0" y="733.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-31">
+    <rect x="0" y="757.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-32">
+    <rect x="0" y="782.3" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-33">
+    <rect x="0" y="806.7" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-34">
+    <rect x="0" y="831.1" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-35">
+    <rect x="0" y="855.5" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-36">
+    <rect x="0" y="879.9" width="1342" height="24.65"/>
+            </clipPath>
+<clipPath id="terminal-2348349807-line-37">
+    <rect x="0" y="904.3" width="1342" height="24.65"/>
+            </clipPath>
+    </defs>
+
+    <rect fill="#292929" stroke="rgba(255,255,255,0.35)" stroke-width="1" x="1" y="1" width="1358" height="999.6" rx="8"/><text class="terminal-2348349807-title" fill="#c5c8c6" text-anchor="middle" x="679" y="27">gitradar&#160;analyze</text>
+            <g transform="translate(26,22)">
+            <circle cx="0" cy="0" r="7" fill="#ff5f57"/>
+            <circle cx="22" cy="0" r="7" fill="#febc2e"/>
+            <circle cx="44" cy="0" r="7" fill="#28c840"/>
+            </g>
+        
+    <g transform="translate(9, 41)" clip-path="url(#terminal-2348349807-clip-terminal)">
+    <rect fill="#608ab1" x="61" y="25.9" width="366" height="24.65" shape-rendering="crispEdges"/>
+    <g class="terminal-2348349807-matrix">
+    <text class="terminal-2348349807-r1" x="0" y="20" textLength="976" clip-path="url(#terminal-2348349807-line-0)">════════════════════════════════════════════════════════════════════════════════</text><text class="terminal-2348349807-r2" x="1342" y="20" textLength="12.2" clip-path="url(#terminal-2348349807-line-0)">
+</text><text class="terminal-2348349807-r2" x="0" y="44.4" textLength="48.8" clip-path="url(#terminal-2348349807-line-1)">&#160;&#160;🎯&#160;</text><text class="terminal-2348349807-r3" x="61" y="44.4" textLength="366" clip-path="url(#terminal-2348349807-line-1)">&#160;MARKET&#160;&amp;&#160;GAP&#160;ANALYSIS&#160;REPORT&#160;</text><text class="terminal-2348349807-r2" x="1342" y="44.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-1)">
+</text><text class="terminal-2348349807-r1" x="0" y="68.8" textLength="976" clip-path="url(#terminal-2348349807-line-2)">════════════════════════════════════════════════════════════════════════════════</text><text class="terminal-2348349807-r2" x="1342" y="68.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-2)">
+</text><text class="terminal-2348349807-r2" x="1342" y="93.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-3)">
+</text><text class="terminal-2348349807-r4" x="0" y="117.6" textLength="24.4" clip-path="url(#terminal-2348349807-line-4)">╭─</text><text class="terminal-2348349807-r4" x="24.4" y="117.6" textLength="402.6" clip-path="url(#terminal-2348349807-line-4)">─────────────────────────────────</text><text class="terminal-2348349807-r5" x="439.2" y="117.6" textLength="439.2" clip-path="url(#terminal-2348349807-line-4)">📌&#160;Market&#160;Overview&#160;&amp;&#160;Saturation&#160;Gauge</text><text class="terminal-2348349807-r4" x="902.8" y="117.6" textLength="414.8" clip-path="url(#terminal-2348349807-line-4)">──────────────────────────────────</text><text class="terminal-2348349807-r4" x="1317.6" y="117.6" textLength="24.4" clip-path="url(#terminal-2348349807-line-4)">─╮</text><text class="terminal-2348349807-r2" x="1342" y="117.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-4)">
+</text><text class="terminal-2348349807-r4" x="0" y="142" textLength="12.2" clip-path="url(#terminal-2348349807-line-5)">│</text><text class="terminal-2348349807-r3" x="24.4" y="142" textLength="256.2" clip-path="url(#terminal-2348349807-line-5)">Project&#160;Idea&#160;Summary:</text><text class="terminal-2348349807-r2" x="280.6" y="142" textLength="1049.2" clip-path="url(#terminal-2348349807-line-5)">&#160;AI&#160;powered&#160;terminal&#160;and&#160;Git&#160;hook&#160;code&#160;review&#160;and&#160;refactoring&#160;tool&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r4" x="1329.8" y="142" textLength="12.2" clip-path="url(#terminal-2348349807-line-5)">│</text><text class="terminal-2348349807-r2" x="1342" y="142" textLength="12.2" clip-path="url(#terminal-2348349807-line-5)">
+</text><text class="terminal-2348349807-r4" x="0" y="166.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-6)">│</text><text class="terminal-2348349807-r4" x="1329.8" y="166.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-6)">│</text><text class="terminal-2348349807-r2" x="1342" y="166.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-6)">
+</text><text class="terminal-2348349807-r4" x="0" y="190.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-7)">│</text><text class="terminal-2348349807-r3" x="24.4" y="190.8" textLength="219.6" clip-path="url(#terminal-2348349807-line-7)">Market&#160;Saturation:</text><text class="terminal-2348349807-r4" x="256.2" y="190.8" textLength="97.6" clip-path="url(#terminal-2348349807-line-7)">Moderate</text><text class="terminal-2348349807-r2" x="353.8" y="190.8" textLength="244" clip-path="url(#terminal-2348349807-line-7)">&#160;(Saturation&#160;Score:&#160;</text><text class="terminal-2348349807-r3" x="597.8" y="190.8" textLength="73.2" clip-path="url(#terminal-2348349807-line-7)">45/100</text><text class="terminal-2348349807-r2" x="671" y="190.8" textLength="48.8" clip-path="url(#terminal-2348349807-line-7)">)&#160;|&#160;</text><text class="terminal-2348349807-r3" x="719.8" y="190.8" textLength="219.6" clip-path="url(#terminal-2348349807-line-7)">Opportunity&#160;Score:</text><text class="terminal-2348349807-r6" x="951.6" y="190.8" textLength="97.6" clip-path="url(#terminal-2348349807-line-7)">85/100&#160;🚀</text><text class="terminal-2348349807-r4" x="1329.8" y="190.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-7)">│</text><text class="terminal-2348349807-r2" x="1342" y="190.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-7)">
+</text><text class="terminal-2348349807-r4" x="0" y="215.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-8)">│</text><text class="terminal-2348349807-r4" x="1329.8" y="215.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-8)">│</text><text class="terminal-2348349807-r2" x="1342" y="215.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-8)">
+</text><text class="terminal-2348349807-r4" x="0" y="239.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-9)">│</text><text class="terminal-2348349807-r3" x="24.4" y="239.6" textLength="183" clip-path="url(#terminal-2348349807-line-9)">Market&#160;Summary:</text><text class="terminal-2348349807-r4" x="1329.8" y="239.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-9)">│</text><text class="terminal-2348349807-r2" x="1342" y="239.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-9)">
+</text><text class="terminal-2348349807-r4" x="0" y="264" textLength="12.2" clip-path="url(#terminal-2348349807-line-10)">│</text><text class="terminal-2348349807-r2" x="12.2" y="264" textLength="1317.6" clip-path="url(#terminal-2348349807-line-10)">&#160;Terminal-based&#160;Git&#160;tools&#160;and&#160;AI&#160;code&#160;review&#160;repositories&#160;have&#160;experienced&#160;rapid&#160;growth.&#160;However,&#160;CLI&#160;tools&#160;</text><text class="terminal-2348349807-r4" x="1329.8" y="264" textLength="12.2" clip-path="url(#terminal-2348349807-line-10)">│</text><text class="terminal-2348349807-r2" x="1342" y="264" textLength="12.2" clip-path="url(#terminal-2348349807-line-10)">
+</text><text class="terminal-2348349807-r4" x="0" y="288.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-11)">│</text><text class="terminal-2348349807-r2" x="12.2" y="288.4" textLength="1317.6" clip-path="url(#terminal-2348349807-line-11)">&#160;featuring&#160;local&#160;LLM&#160;fallback&#160;and&#160;sub-second&#160;Groq&#160;inference&#160;are&#160;not&#160;yet&#160;saturated.&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r4" x="1329.8" y="288.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-11)">│</text><text class="terminal-2348349807-r2" x="1342" y="288.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-11)">
+</text><text class="terminal-2348349807-r4" x="0" y="312.8" textLength="1342" clip-path="url(#terminal-2348349807-line-12)">╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="terminal-2348349807-r2" x="1342" y="312.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-12)">
+</text><text class="terminal-2348349807-r2" x="1342" y="337.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-13)">
+</text><text class="terminal-2348349807-r7" x="0" y="361.6" textLength="1329.8" clip-path="url(#terminal-2348349807-line-14)">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;🏆&#160;Top&#160;Competitors&#160;&amp;&#160;Analysis&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1342" y="361.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-14)">
+</text><text class="terminal-2348349807-r2" x="0" y="386" textLength="1342" clip-path="url(#terminal-2348349807-line-15)">┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓</text><text class="terminal-2348349807-r2" x="1342" y="386" textLength="12.2" clip-path="url(#terminal-2348349807-line-15)">
+</text><text class="terminal-2348349807-r2" x="0" y="410.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-16)">┃</text><text class="terminal-2348349807-r8" x="24.4" y="410.4" textLength="305" clip-path="url(#terminal-2348349807-line-16)">Competitor&#160;Repo&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="341.6" y="410.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-16)">┃</text><text class="terminal-2348349807-r8" x="366" y="410.4" textLength="427" clip-path="url(#terminal-2348349807-line-16)">Key&#160;Strengths&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="805.2" y="410.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-16)">┃</text><text class="terminal-2348349807-r8" x="829.6" y="410.4" textLength="488" clip-path="url(#terminal-2348349807-line-16)">Weaknesses&#160;&amp;&#160;Gaps&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="410.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-16)">┃</text><text class="terminal-2348349807-r2" x="1342" y="410.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-16)">
+</text><text class="terminal-2348349807-r2" x="0" y="434.8" textLength="1342" clip-path="url(#terminal-2348349807-line-17)">┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩</text><text class="terminal-2348349807-r2" x="1342" y="434.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-17)">
+</text><text class="terminal-2348349807-r2" x="0" y="459.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-18)">│</text><text class="terminal-2348349807-r1" x="24.4" y="459.2" textLength="305" clip-path="url(#terminal-2348349807-line-18)">owner/ai-code-reviewer&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="341.6" y="459.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-18)">│</text><text class="terminal-2348349807-r9" x="366" y="459.2" textLength="427" clip-path="url(#terminal-2348349807-line-18)">•&#160;Popular&#160;GitHub&#160;Action&#160;integration</text><text class="terminal-2348349807-r2" x="805.2" y="459.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-18)">│</text><text class="terminal-2348349807-r10" x="829.6" y="459.2" textLength="488" clip-path="url(#terminal-2348349807-line-18)">•&#160;High&#160;API&#160;latency&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="459.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-18)">│</text><text class="terminal-2348349807-r2" x="1342" y="459.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-18)">
+</text><text class="terminal-2348349807-r2" x="0" y="483.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-19)">│</text><text class="terminal-2348349807-r2" x="341.6" y="483.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-19)">│</text><text class="terminal-2348349807-r9" x="366" y="483.6" textLength="427" clip-path="url(#terminal-2348349807-line-19)">•&#160;OpenAI&#160;API&#160;support&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="805.2" y="483.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-19)">│</text><text class="terminal-2348349807-r10" x="829.6" y="483.6" textLength="488" clip-path="url(#terminal-2348349807-line-19)">•&#160;Lacks&#160;interactive&#160;terminal&#160;UI&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="483.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-19)">│</text><text class="terminal-2348349807-r2" x="1342" y="483.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-19)">
+</text><text class="terminal-2348349807-r2" x="0" y="508" textLength="12.2" clip-path="url(#terminal-2348349807-line-20)">│</text><text class="terminal-2348349807-r1" x="24.4" y="508" textLength="305" clip-path="url(#terminal-2348349807-line-20)">dev/git-ai-hooks&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="341.6" y="508" textLength="12.2" clip-path="url(#terminal-2348349807-line-20)">│</text><text class="terminal-2348349807-r9" x="366" y="508" textLength="427" clip-path="url(#terminal-2348349807-line-20)">•&#160;Easy&#160;git-hook&#160;installation&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="805.2" y="508" textLength="12.2" clip-path="url(#terminal-2348349807-line-20)">│</text><text class="terminal-2348349807-r10" x="829.6" y="508" textLength="488" clip-path="url(#terminal-2348349807-line-20)">•&#160;Supports&#160;single&#160;programming&#160;language&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="508" textLength="12.2" clip-path="url(#terminal-2348349807-line-20)">│</text><text class="terminal-2348349807-r2" x="1342" y="508" textLength="12.2" clip-path="url(#terminal-2348349807-line-20)">
+</text><text class="terminal-2348349807-r2" x="0" y="532.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-21)">│</text><text class="terminal-2348349807-r2" x="341.6" y="532.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-21)">│</text><text class="terminal-2348349807-r2" x="805.2" y="532.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-21)">│</text><text class="terminal-2348349807-r10" x="829.6" y="532.4" textLength="488" clip-path="url(#terminal-2348349807-line-21)">only&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="532.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-21)">│</text><text class="terminal-2348349807-r2" x="1342" y="532.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-21)">
+</text><text class="terminal-2348349807-r2" x="0" y="556.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-22)">│</text><text class="terminal-2348349807-r2" x="341.6" y="556.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-22)">│</text><text class="terminal-2348349807-r2" x="805.2" y="556.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-22)">│</text><text class="terminal-2348349807-r10" x="829.6" y="556.8" textLength="488" clip-path="url(#terminal-2348349807-line-22)">•&#160;No&#160;custom&#160;rule&#160;engine&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</text><text class="terminal-2348349807-r2" x="1329.8" y="556.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-22)">│</text><text class="terminal-2348349807-r2" x="1342" y="556.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-22)">
+</text><text class="terminal-2348349807-r2" x="0" y="581.2" textLength="1342" clip-path="url(#terminal-2348349807-line-23)">└───────────────────────────┴─────────────────────────────────────┴──────────────────────────────────────────┘</text><text class="terminal-2348349807-r2" x="1342" y="581.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-23)">
+</text><text class="terminal-2348349807-r2" x="1342" y="605.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-24)">
+</text><text class="terminal-2348349807-r10" x="0" y="630" textLength="24.4" clip-path="url(#terminal-2348349807-line-25)">╭─</text><text class="terminal-2348349807-r10" x="24.4" y="630" textLength="524.6" clip-path="url(#terminal-2348349807-line-25)">───────────────────────────────────────────</text><text class="terminal-2348349807-r11" x="561.2" y="630" textLength="219.6" clip-path="url(#terminal-2348349807-line-25)">Unmet&#160;Needs&#160;(Gaps)</text><text class="terminal-2348349807-r10" x="793" y="630" textLength="524.6" clip-path="url(#terminal-2348349807-line-25)">───────────────────────────────────────────</text><text class="terminal-2348349807-r10" x="1317.6" y="630" textLength="24.4" clip-path="url(#terminal-2348349807-line-25)">─╮</text><text class="terminal-2348349807-r2" x="1342" y="630" textLength="12.2" clip-path="url(#terminal-2348349807-line-25)">
+</text><text class="terminal-2348349807-r10" x="0" y="654.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-26)">│</text><text class="terminal-2348349807-r12" x="24.4" y="654.4" textLength="366" clip-path="url(#terminal-2348349807-line-26)">🚨&#160;Unmet&#160;Needs&#160;&amp;&#160;Ecosystem&#160;Gaps</text><text class="terminal-2348349807-r10" x="1329.8" y="654.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-26)">│</text><text class="terminal-2348349807-r2" x="1342" y="654.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-26)">
+</text><text class="terminal-2348349807-r10" x="0" y="678.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-27)">│</text><text class="terminal-2348349807-r10" x="1329.8" y="678.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-27)">│</text><text class="terminal-2348349807-r2" x="1342" y="678.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-27)">
+</text><text class="terminal-2348349807-r10" x="0" y="703.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-28)">│</text><text class="terminal-2348349807-r3" x="24.4" y="703.2" textLength="36.6" clip-path="url(#terminal-2348349807-line-28)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="703.2" textLength="24.4" clip-path="url(#terminal-2348349807-line-28)">❌&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="703.2" textLength="707.6" clip-path="url(#terminal-2348349807-line-28)">Instant&#160;feedback&#160;on&#160;large&#160;git&#160;diffs&#160;with&#160;ultra-low&#160;latency</text><text class="terminal-2348349807-r10" x="1329.8" y="703.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-28)">│</text><text class="terminal-2348349807-r2" x="1342" y="703.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-28)">
+</text><text class="terminal-2348349807-r10" x="0" y="727.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-29)">│</text><text class="terminal-2348349807-r3" x="24.4" y="727.6" textLength="36.6" clip-path="url(#terminal-2348349807-line-29)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="727.6" textLength="24.4" clip-path="url(#terminal-2348349807-line-29)">❌&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="727.6" textLength="829.6" clip-path="url(#terminal-2348349807-line-29)">Offline&#160;local&#160;LLM&#160;(Ollama&#160;/&#160;Llama.cpp)&#160;fallback&#160;support&#160;when&#160;offline</text><text class="terminal-2348349807-r10" x="1329.8" y="727.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-29)">│</text><text class="terminal-2348349807-r2" x="1342" y="727.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-29)">
+</text><text class="terminal-2348349807-r10" x="0" y="752" textLength="12.2" clip-path="url(#terminal-2348349807-line-30)">│</text><text class="terminal-2348349807-r3" x="24.4" y="752" textLength="36.6" clip-path="url(#terminal-2348349807-line-30)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="752" textLength="24.4" clip-path="url(#terminal-2348349807-line-30)">❌&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="752" textLength="610" clip-path="url(#terminal-2348349807-line-30)">Rich&#160;interactive&#160;terminal&#160;visual&#160;diff&#160;highlighting</text><text class="terminal-2348349807-r10" x="1329.8" y="752" textLength="12.2" clip-path="url(#terminal-2348349807-line-30)">│</text><text class="terminal-2348349807-r2" x="1342" y="752" textLength="12.2" clip-path="url(#terminal-2348349807-line-30)">
+</text><text class="terminal-2348349807-r10" x="0" y="776.4" textLength="1342" clip-path="url(#terminal-2348349807-line-31)">╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="terminal-2348349807-r2" x="1342" y="776.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-31)">
+</text><text class="terminal-2348349807-r9" x="0" y="800.8" textLength="24.4" clip-path="url(#terminal-2348349807-line-32)">╭─</text><text class="terminal-2348349807-r9" x="24.4" y="800.8" textLength="512.4" clip-path="url(#terminal-2348349807-line-32)">──────────────────────────────────────────</text><text class="terminal-2348349807-r6" x="549" y="800.8" textLength="231.8" clip-path="url(#terminal-2348349807-line-32)">Key&#160;Differentiators</text><text class="terminal-2348349807-r9" x="793" y="800.8" textLength="524.6" clip-path="url(#terminal-2348349807-line-32)">───────────────────────────────────────────</text><text class="terminal-2348349807-r9" x="1317.6" y="800.8" textLength="24.4" clip-path="url(#terminal-2348349807-line-32)">─╮</text><text class="terminal-2348349807-r2" x="1342" y="800.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-32)">
+</text><text class="terminal-2348349807-r9" x="0" y="825.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-33)">│</text><text class="terminal-2348349807-r12" x="24.4" y="825.2" textLength="256.2" clip-path="url(#terminal-2348349807-line-33)">💎&#160;Key&#160;Differentiators</text><text class="terminal-2348349807-r9" x="1329.8" y="825.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-33)">│</text><text class="terminal-2348349807-r2" x="1342" y="825.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-33)">
+</text><text class="terminal-2348349807-r9" x="0" y="849.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-34)">│</text><text class="terminal-2348349807-r9" x="1329.8" y="849.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-34)">│</text><text class="terminal-2348349807-r2" x="1342" y="849.6" textLength="12.2" clip-path="url(#terminal-2348349807-line-34)">
+</text><text class="terminal-2348349807-r9" x="0" y="874" textLength="12.2" clip-path="url(#terminal-2348349807-line-35)">│</text><text class="terminal-2348349807-r3" x="24.4" y="874" textLength="36.6" clip-path="url(#terminal-2348349807-line-35)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="874" textLength="24.4" clip-path="url(#terminal-2348349807-line-35)">✨&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="874" textLength="744.2" clip-path="url(#terminal-2348349807-line-35)">Sub-second&#160;response&#160;latency&#160;leveraging&#160;Groq&#160;Llama&#160;3&#160;inference</text><text class="terminal-2348349807-r9" x="1329.8" y="874" textLength="12.2" clip-path="url(#terminal-2348349807-line-35)">│</text><text class="terminal-2348349807-r2" x="1342" y="874" textLength="12.2" clip-path="url(#terminal-2348349807-line-35)">
+</text><text class="terminal-2348349807-r9" x="0" y="898.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-36)">│</text><text class="terminal-2348349807-r3" x="24.4" y="898.4" textLength="36.6" clip-path="url(#terminal-2348349807-line-36)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="898.4" textLength="24.4" clip-path="url(#terminal-2348349807-line-36)">✨&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="898.4" textLength="829.6" clip-path="url(#terminal-2348349807-line-36)">Extensible&#160;open-source&#160;rules&#160;engine&#160;with&#160;local&#160;configuration&#160;support</text><text class="terminal-2348349807-r9" x="1329.8" y="898.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-36)">│</text><text class="terminal-2348349807-r2" x="1342" y="898.4" textLength="12.2" clip-path="url(#terminal-2348349807-line-36)">
+</text><text class="terminal-2348349807-r9" x="0" y="922.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-37)">│</text><text class="terminal-2348349807-r3" x="24.4" y="922.8" textLength="36.6" clip-path="url(#terminal-2348349807-line-37)">&#160;•&#160;</text><text class="terminal-2348349807-r2" x="61" y="922.8" textLength="24.4" clip-path="url(#terminal-2348349807-line-37)">✨&#160;</text><text class="terminal-2348349807-r3" x="97.6" y="922.8" textLength="658.8" clip-path="url(#terminal-2348349807-line-37)">Rich&#160;color-coded&#160;developer-centric&#160;terminal&#160;experience</text><text class="terminal-2348349807-r9" x="1329.8" y="922.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-37)">│</text><text class="terminal-2348349807-r2" x="1342" y="922.8" textLength="12.2" clip-path="url(#terminal-2348349807-line-37)">
+</text><text class="terminal-2348349807-r9" x="0" y="947.2" textLength="1342" clip-path="url(#terminal-2348349807-line-38)">╰────────────────────────────────────────────────────────────────────────────────────────────────────────────╯</text><text class="terminal-2348349807-r2" x="1342" y="947.2" textLength="12.2" clip-path="url(#terminal-2348349807-line-38)">
+</text>
+    </g>
+    </g>
+</svg>
