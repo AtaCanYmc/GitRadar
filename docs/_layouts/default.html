@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  {% seo %}
+  <link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..750&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/logo.png' | relative_url }}" alt="" width="32" height="32">
+      GitRadar
+    </a>
+    <nav aria-label="Main">
+      <a href="{{ '/getting-started.html' | relative_url }}">Docs</a>
+      <a href="{{ site.demo_url }}">Web demo</a>
+      <a href="{{ site.repo_url }}">GitHub</a>
+    </nav>
+  </header>
+  {{ content }}
+  <footer class="site-footer">
+    <p>GitRadar is open source under the <a href="{{ site.repo_url }}/blob/main/LICENSE">MIT License</a>.</p>
+    <nav aria-label="Project">
+      <a href="{{ site.repo_url }}/blob/main/CHANGELOG.md">Changelog</a>
+      <a href="{{ site.repo_url }}/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="{{ site.repo_url }}/blob/main/CONTRIBUTING.md">Contributing</a>
+      <a href="{{ site.repo_url }}/blob/main/SECURITY.md">Security</a>
+    </nav>
+  </footer>
+</body>
+</html>

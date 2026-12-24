@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<div class="doc">
+  <nav class="doc-nav" aria-label="Documentation">
+    <ul>
+      {% for item in site.nav %}
+      <li><a href="{{ item.path | relative_url }}"{% if page.url == item.path %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  <main id="main" class="prose">
+    {{ content }}
+    <p class="edit"><a href="{{ site.repo_url }}/edit/main/docs/{{ page.path }}">Edit this page on GitHub</a></p>
+  </main>
+</div>

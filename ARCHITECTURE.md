@@ -164,5 +164,5 @@ Repositories with `relevance_score < min_relevance` are removed. If no repositor
 | Invalid or expired AI API key (`401`) | `LLMService._completion_with_fallback` | Catches `AuthenticationError` immediately without retrying fallback models and raises a descriptive `ValueError`. |
 | Provider rejects `response_format` JSON mode | `LLMService._completion_with_fallback` | Retries completion without `response_format`, strips `<think>` tags and code fences, and parses via `extract_json()`. |
 | Trailing commas in LLM JSON output | `extract_json` | Applies regex sanitization `re.sub(r",\s*([\}\]])", r"\1", cleaned)` before re-parsing with `json.loads()`. |
-| GitHub REST API rate limit exceeded (`403`) | `GitHubService.search_repositories` | Raises `RuntimeError` instructing the user to configure `GITHUB_TOKEN`. |
+| GitHub REST API rate limit exceeded (`403`) | `GitHubService.search_repositories` | Raises `RuntimeError` instructing the user to configure `GITHUB_TOKEN`. `search_and_enrich` discards failed searches, so `gitradar analyze` reports that no repositories were found instead. |
 | Active asyncio event loop in web server | `gitradar.web.app.safe_run_async` | Detects running event loop via `asyncio.get_running_loop()` and dispatches coroutine execution to a single-worker `ThreadPoolExecutor`. |

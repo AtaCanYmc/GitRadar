@@ -8,6 +8,7 @@ This document defines the development environment setup, validation requirements
 - [Development Setup](#development-setup)
 - [Test and Verification Suite](#test-and-verification-suite)
 - [Subsystem Extension Guides](#subsystem-extension-guides)
+- [Documentation and Website](#documentation-and-website)
 - [Conventional Commits](#conventional-commits)
 - [Pull Request Checklist](#pull-request-checklist)
 
@@ -71,13 +72,22 @@ The local web interface and Vercel demo share core Flask endpoints and frontend 
 3. Run `make sync-demo` to propagate changes into `demo/`.
 4. Add or update route tests in `tests/test_web.py`.
 
+## Documentation and Website
+
+The Markdown files in `docs/` are the source for both the GitHub documentation and the [project website](https://atacanymc.com.tr/GitRadar/). GitHub Pages builds them with Jekyll from the `docs/` folder on `main`.
+
+1. Edit or add a page in `docs/`. New pages also need an entry under `nav` in `docs/_config.yml`.
+2. Link between pages with relative `.md` paths. Use full GitHub URLs for files outside `docs/`, because the website does not include them.
+3. Edit the landing page in `docs/index.html` and its styles in `docs/assets/site.css`.
+4. If you change the ranking formula in `gitradar/services/github.py`, update `docs/assets/scope.js` to match.
+
 ## Conventional Commits
 
 GitRadar uses Release Please for automated semantic versioning and PyPI publishing. Commit messages must follow the [Conventional Commits](https://www.conventionalcommits.org/) specification:
 
 | Prefix | Version Impact | Purpose |
 | :--- | :--- | :--- |
-| `feat(scope):` | Minor (`0.1.x` -> `0.2.0`) | New CLI command, API endpoint, or prompt pipeline stage |
+| `feat(scope):` | Patch before `1.0.0` (`0.1.5` -> `0.1.6`), minor after | New CLI command, API endpoint, or prompt pipeline stage |
 | `fix(scope):` | Patch (`0.1.5` -> `0.1.6`) | Bug fix, error handling refinement, or schema correction |
 | `docs(scope):` | None | Documentation and governance updates |
 | `refactor(scope):` | None | Internal code restructuring with no behavior change |
