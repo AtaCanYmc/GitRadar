@@ -71,6 +71,8 @@ def analyze(
         # Step 4: Display Final Report
         ui.display_gap_report(report)
 
+    except typer.Exit:
+        raise
     except ValueError as ve:
         ui.display_error(str(ve))
         raise typer.Exit(code=1)

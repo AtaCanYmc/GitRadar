@@ -121,6 +121,12 @@ class GitHubService:
                     if repo.full_name not in all_repos:
                         all_repos[repo.full_name] = repo
 
+        # Partial results are still useful, but a failed search must not look like an empty one.
+        if not all_repos:
+            for res in search_results:
+                if isinstance(res, BaseException):
+                    raise res
+
         sorted_repos = sorted(all_repos.values(), key=lambda r: (r.stars, r.forks, r.full_name), reverse=True)[:limit]
 
         if fetch_readmes and sorted_repos:
